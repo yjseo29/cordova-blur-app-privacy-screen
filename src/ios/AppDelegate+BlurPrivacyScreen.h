@@ -1,3 +1,0 @@
-@interface AppDelegate (BlurPrivacyScreen) {}
-
-@end
